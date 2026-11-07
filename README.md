@@ -37,6 +37,7 @@ built in record function showing the app's core functionalities without audio.
 
 > [!IMPORTANT]
 > - You will need to **submit a zip file containing BOTH the video and LICENSE.md on Canvas**
+> - Do not submit your Android Studio Project/Codebase. Failure to do so will result in an "incomplete"
 > - **Name the zip file and your video file `[your CCID]_decision_making_app`**. For example, the zip file as `student1_decision_making_app.zip` and the video file as `student1_decision_making_app.mp4`
 > - We have included a bash script called `check_filename_a0.sh` that you can use to check the name of your zip file. Put the bash script in the same directory as the zip file, and then run it.
 
