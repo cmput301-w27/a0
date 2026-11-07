@@ -19,14 +19,18 @@ You decide that your app will have 3 buttons, each with a different probability 
 ## Submission Specification
 - LICENSE your assignment with an opensource license. **Add a LICENSE.md file** to your zip file that contains an opensource license that will be used for the assignment.
     - Apache 2.0 or GPL 3.0 or AGPL 3.0 are recommended
-- Once you finish making the decision-making app, **screen-record a video, no longer than 1 minute** showcasing the actions in the following order:
+- Once you finish making the decision-making app, **screen-record a video, no longer than 1 minute** using Android Studio's
+built in record function showing the app's core functionalities without audio.
+- The video should ONLY show the Android emulator. Your code should not be visible. 
+  Recording with a 3rd party application or your phone will result in marks being deducted.
+- Showcase your app's functionality in the following order:
 1. Click the 1st button 6 times
 2. Click the 2nd button 8 times
 3. Click the 3rd button 10 times
 4. *OPTIONAL: If you have more buttons/features, you can show them after the above actions*
 > [!NOTE]
 > - Please pause for a brief moment in between clicks so that outputs can be clearly seen
-> - You may be unlucky enough that the output stays the same for all 30 (or more) clicks. Try recording the video again so we can see that the output isn't hardcoded.
+> - You may be unlucky enough that the output stays the same for all 24 (or more) clicks. Try recording the video again so we can see that the output isn't hardcoded.
 
 
 > [!IMPORTANT]
