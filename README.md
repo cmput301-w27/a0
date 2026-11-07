@@ -21,8 +21,10 @@ You decide that your app will have 3 buttons, each with a different probability 
     - Apache 2.0 or GPL 3.0 or AGPL 3.0 are recommended
 - Once you finish making the decision-making app, **screen-record a video, no longer than 1 minute** using Android Studio's
 built in record function showing the app's core functionalities without audio.
-- The video should ONLY show the Android emulator. Your code should not be visible. 
+- The video should ONLY show the Android Emulator. Your code should not be visible. 
   Recording with a 3rd party application or your phone will result in marks being deducted.
+- **Note**: The video file 50 MB or less. Lower the recording 
+            resolution if necessary.
 - Showcase your app's functionality in the following order:
 1. Click the 1st button 6 times
 2. Click the 2nd button 8 times
