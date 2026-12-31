@@ -46,6 +46,8 @@ built in record function showing the app's core functionalities without audio.
 - It will be graded on a "complete/incomplete" basis. You will receive the full 1% if you follow ALL requirements and submission specifications properly. Missing at least 1 requirement or submission specification will earn you 0%. **There will be no exceptions, partial marks, or late submissions allowed.**
 - Furthermore, while app aesthetics are not emphasized, the app should be intuitive and clear. We welcome you to be creative!
 
+- **AI Use:** Students must follow the course syllabus regarding the citation and acknowledgement of AI-generated content. All AI transcripts should be recorded and stored (as JSON/markdown). Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human readable. Students must be able to explain their submitted work and provide evidence of their individual contributions and understanding when requested. Excessively verbose, unreviewed, or unexplained AI-generated content is not acceptable.
+
 ## Getting Started 
 If you are unsure of how to get started on assignment 0, please refer to the Android Basics with Compose course: https://developer.android.com/courses/android-basics-compose/course?hl=en <br></br>
 In particular, check out `Introduction to Kotlin` (Unit 1) and `Kotlin fundamentals` (Unit 2) to learn basic Kotlin skills, `Setup Android Studio` (Unit 1) to install and familiarize yourself with Android Studio if you haven't already, and `Build a basic layout` (Unit 1) to learn how to use Jetpack Compose to create basic UI.
