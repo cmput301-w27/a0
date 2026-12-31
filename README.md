@@ -22,8 +22,8 @@ You decide that your app will have 3 buttons, each with a different probability 
 - Once you finish making the decision-making app, **screen-record a video, no longer than 1 minute** using Android Studio's
 built in record function showing the app's core functionalities without audio.
     - The video should ONLY show the Android Emulator. Your code should not be visible. 
-      Recording with a 3rd party application or your phone will result in marks being deducted.
-    - **Note**: The video file 50 MB or less. Lower the recording 
+      Recording with a 3rd party application or your phone will result in an incomplete submission.
+    - **Note**: The video file must be 50 MB or less. Lower the recording 
             resolution if necessary.
 - Showcase your app's functionality in the following order:
 1. Click the 1st button 6 times
@@ -46,7 +46,7 @@ built in record function showing the app's core functionalities without audio.
 - It will be graded on a "complete/incomplete" basis. You will receive the full 1% if you follow ALL requirements and submission specifications properly. Missing at least 1 requirement or submission specification will earn you 0%. **There will be no exceptions, partial marks, or late submissions allowed.**
 - Furthermore, while app aesthetics are not emphasized, the app should be intuitive and clear. We welcome you to be creative!
 
-- **AI Use:** Students must follow the course syllabus regarding the citation and acknowledgement of AI-generated content. All AI transcripts should be recorded and stored (as JSON/markdown). Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human readable. Students must be able to explain their submitted work and provide evidence of their individual contributions and understanding when requested. Excessively verbose, unreviewed, or unexplained AI-generated content is not acceptable.
+- **AI Use:** Students must follow the course syllabus regarding the citation and acknowledgement of AI-generated content. All AI transcripts must be recorded and stored (as JSON/markdown). Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human readable. Students must be able to explain their submitted work and provide evidence of their individual contributions and understanding when requested. Excessively verbose, unreviewed, or unexplained AI-generated content is not acceptable.
 
 ## Getting Started 
 If you are unsure of how to get started on assignment 0, please refer to the Android Basics with Compose course: https://developer.android.com/courses/android-basics-compose/course?hl=en <br></br>
@@ -55,6 +55,10 @@ In particular, check out `Introduction to Kotlin` (Unit 1) and `Kotlin fundament
 > [!TIP]
 > Check out the `Add a button to an app` (Unit 2) pathway to create a simple Dice Roller App. You can use this as a solid starting point for assignment 0.
 > While you could copy the solution code they provide, if you understand what is going on, you can very easily add to the existing Dice Roller App code to create your decision-making app.
+
+> [!TIP]
+> When developing your app, follow _Object Oriented Programming (OOP)_ practices by using appropriate classes, objects, and methods to organize its functionality. Keep the decision-making logic separate from the user interface by using separate class files.
+
 
 ## Example
 | Initial Screen | No Output | Yes Output | Alternative Initial Screen |
